@@ -2,9 +2,9 @@
 <addons><addon id="repository.dmnk" name="DMNK Kodi REPO" version="1.0.0" provider-name="DMNK.TECH">
 	<extension point="xbmc.addon.repository" name="DMNK Kodi REPO">
 		<dir>
-			<info compressed="false">https://githubusercontent.com</info>
-			<checksum>https://githubusercontent.com</checksum>
-			<datadir zip="true">https://githubusercontent.com</datadir>
+			<info compressed="false">https://dmnk-tech.github.io/kodi-repo/repo/zips/addons.xml</info>
+			<checksum>https://dmnk-tech.github.io/kodi-repo/repo/zips/addons.xml.md5</checksum>
+			<datadir zip="true">https://dmnk-tech.github.io/kodi-repo/repo/zips/</datadir>
 		</dir>
 	</extension>
 	<extension point="xbmc.addon.metadata">
@@ -16,4 +16,17 @@
 			<icon>icon.png</icon>
 		</assets>
 	</extension>
+</addon><addon id="resource.images.flatty_weather.default" name="Flatty Weather" version="1.2.0" provider-name="DMNK.TECH">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0" />
+  </requires>
+  <extension point="kodi.resource.images" type="weather" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">Flatty Weather Addon</summary>
+    <description lang="en">Modern addon weather iconset with flat, materialistic, coloured and modern design for Kodi created by Dominik.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
 </addon></addons>

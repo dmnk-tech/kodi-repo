@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="resource.images.flatty_weather.default"
+       name="Flatty Weather"
+       version="1.2.0"
+       provider-name="DMNK.TECH">
+  <requires>
+    <import addon="kodi.resource" version="1.0.0"/>
+  </requires>
+  <extension point="kodi.resource.images"
+             type="weather" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">Flatty Weather Addon</summary>
+    <description lang="en">Modern addon weather iconset with flat, materialistic, coloured and modern design for Kodi created by Dominik.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>
