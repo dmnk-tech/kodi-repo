@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons><addon id="repository.dmnk" name="DMNK Kodi REPO" version="1.0.0" provider-name="DMNK.TECH">
+	<extension point="xbmc.addon.repository" name="DMNK Kodi REPO">
+		<dir>
+			<info compressed="false">https://githubusercontent.com</info>
+			<checksum>https://githubusercontent.com</checksum>
+			<datadir zip="true">https://githubusercontent.com</datadir>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary>DMNK Kodi REPO</summary>
+		<description>Repository with all kodi addons builded by DMNK.TECH which are most useful.</description>
+		<disclaimer />
+		<platform>all</platform>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon></addons>
