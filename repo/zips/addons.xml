@@ -29,4 +29,17 @@
       <icon>icon.png</icon>
     </assets>
   </extension>
+</addon><addon id="resource.uisounds.flatui-guisounds" version="2.0.0" name="Flat UI GUI Sounds" provider-name="DMNK.TECH">
+    <requires>
+        <import addon="kodi.resource" version="1.0.0" />
+    </requires>
+    <extension point="kodi.resource.uisounds" />
+    <extension point="kodi.addon.metadata">
+        <summary lang="en">Flat UI GUI Sounds</summary>
+        <description lang="en">A collection of flat-style GUI sounds for Kodi perfect for a modern interface</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
 </addon></addons>
